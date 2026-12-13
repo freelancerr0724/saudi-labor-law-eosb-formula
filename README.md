@@ -6,7 +6,7 @@ A clean, open-source reference for calculating statutory End-of-Service Benefits
 If you want an instant calculation with PDF breakdown, Article 77 termination compensation, and leave encashment, use the free web tool:
 - **English:** [KSA Gratuity Calculator](https://ksagratuitycalculator.com/)
 - **Arabic:** [حاسبة مكافأة نهاية الخدمة](https://ksagratuitycalculator.com/ar/)
-- **HR Letter Templates:** [Resignation & Clearance Templates](https://ksagratuitycalculator.com/templates)
+- **HR Letter Templates:** [Resignation & Clearance Templates](https://ksagratuitycalculator.com/en/templates)
 
 ## Statutory Rules Summary
 
